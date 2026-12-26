@@ -1,0 +1,15 @@
+#Compiled binaries
+server
+src/main
+
+#Object files
+*.o
+
+#Build directories
+build/
+
+#Editor settings
+.vscode/
+
+#logs 
+*.log
